@@ -50,7 +50,7 @@ Réalisé seul dans le cadre d’un cours (2025) : compte de résultat, plan de 
 
 ## Certifications
 
-- **SecNumacadémie (ANSSI)**, attestation de suivi, 2025 : Panorama de la SSI (80 %), Sécurité de l’authentification (84 %), Sécurité sur internet (88 %), Sécurité du poste de travail et nomadisme (88 %). Attestation disponible sur demande.
+- **SecNumacadémie (ANSSI)**, attestation de suivi, 2025 : Panorama de la SSI (80 %), Sécurité de l’authentification (84 %), Sécurité sur internet (88 %), Sécurité du poste de travail et nomadisme (88 %). [Voir l’attestation (PDF)](ressources/attestation-anssi.pdf)
 - **TOEIC**, 825/990, niveau B2, passé le 27 mars 2025 (valable jusqu’au 27 mars 2027). Attestation disponible sur demande.
 
 ## Compétences
