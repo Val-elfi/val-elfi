@@ -46,7 +46,7 @@ Réalisé seul dans le cadre d’un cours (2025) : compte de résultat, plan de 
 
 ## Compétences
 
-- **Informatique** : Python, Java, JavaScript, HTML/CSS, C, SQL, Node-RED, Express, MongoDB, Apache, Babylon.js
+- **Informatique** : Python, Java, JavaScript, HTML/CSS, C, SQL, Node-RED, Express, MongoDB, Babylon.js
 - **Bureautique et finance** : Microsoft Office, Excel (tableaux de bord), prévision de trésorerie, notions de comptabilité
 - **Langues** : français (langue maternelle), anglais (B2), italien (B1)
 - **Savoir-être** : pragmatique, curieux, calme, à l’écoute en équipe
