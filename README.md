@@ -8,7 +8,7 @@
 
 | Période | Formation | Établissement |
 |---|---|---|
-| En cours | M1 MIAGE, parcours IA2 | Université Côte d’Azur |
+| En cours | M1 MIAGE, parcours IA2 | Université Côte d’Azur (Sophia Antipolis |
 | 2025-2026 | L3 MIASHS, parcours MIAGE | Université Côte d’Azur (Sophia Antipolis) |
 | 2023-2025 | BUT/DUT Informatique, puis poursuite en MIAGE | IUT Nice Côte d’Azur |
 | 2020-2023 | Baccalauréat, mention bien (Maths expertes, NSI) | Lycée Alexis de Tocqueville, Grasse |
