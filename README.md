@@ -33,10 +33,7 @@ Création et mise en ligne d’un site d’actualités tech, en français et en 
 ### Générateur d’exercices de maths ([maths-entrainement](https://github.com/Val-elfi/maths-entrainement))
 Calcul mental et maths en Python : génération et vérification d’exercices, decks de révision espacée et tests. Licence MIT.
 
-### Jeu web en Canvas ([JeuxWebMIAGEL3](https://github.com/Val-elfi/JeuxWebMIAGEL3))
-Jeu HTML5 Canvas et JavaScript avec trois modes, score et difficulté progressive. Projet de cours.
-
-### Jeu 3D Babylon.js ([L3_web_games](https://github.com/raphagct/L3_web_games))
+### Jeu WEB en Canvas et 3D Babylon.js ([L3_web_games](https://github.com/raphagct/L3_web_games))
 Projet de groupe, avec Raphaël Guichet : conception des maps et du design du jeu.
 
 ### Modèle financier prévisionnel 2026-2028
