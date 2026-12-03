@@ -39,15 +39,6 @@ Projet de groupe, avec Raphaël Guichet : conception des maps et du design du je
 ### Modèle financier prévisionnel 2026-2028
 Réalisé seul dans le cadre d’un cours (2025) : compte de résultat, plan de trésorerie mensuel, budgets, charges sociales et intérêts d’emprunt. Données fictives. [Télécharger le fichier Excel](ressources/modele-financier-2026-2028.xlsx)
 
-### Autres projets académiques et personnels
-- Outil de compression de fichiers
-- Jeu du memory en C
-- Site web hébergé et serveur Apache configuré
-- ERP pour une station-service
-- Jeu de société en Java
-- Dashboard d’analyse de performance d’actions sur Excel
-- Simulation de création d’entreprise et prévision de trésorerie sur 3 ans
-
 ## Certifications
 
 - **SecNumacadémie (ANSSI)**, attestation de suivi, 2025 : Panorama de la SSI (80 %), Sécurité de l’authentification (84 %), Sécurité sur internet (88 %), Sécurité du poste de travail et nomadisme (88 %). [Voir l’attestation (PDF)](ressources/attestation-anssi.pdf)
