@@ -37,7 +37,7 @@ Calcul mental et maths en Python : génération et vérification d’exercices, 
 Projet de groupe, avec Raphaël Guichet : conception des maps et du design du jeu.
 
 ### Modèle financier prévisionnel 2026-2028
-Réalisé seul dans le cadre d’un cours (2025) : compte de résultat, plan de trésorerie mensuel, budgets, charges sociales et intérêts d’emprunt. Fichier disponible sur demande.
+Réalisé seul dans le cadre d’un cours (2025) : compte de résultat, plan de trésorerie mensuel, budgets, charges sociales et intérêts d’emprunt. Données fictives. [Télécharger le fichier Excel](ressources/modele-financier-2026-2028.xlsx)
 
 ### Autres projets académiques et personnels
 - Outil de compression de fichiers
